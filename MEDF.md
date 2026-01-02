@@ -71,6 +71,3 @@ Encrypted Frontend Environment: Securing API Keys (serving as an encrypted ".env
 - AES-GCM: The current gold standard for symmetric encryption, providing both speed and security.
 - Vanilla JS: Pure JavaScript code without external frameworks or libraries.
 - Base64: A binary-to-text encoding scheme used to represent images as strings.Ciphertext: The encrypted version of the data, unreadable without the correct key.
-
-© 2025-2026 Allwaysever Project: MirAI
-This project is under [Apache 2.0 license](https://github.com/Allwaysever/MirAI/blob/main/LICENSE)
