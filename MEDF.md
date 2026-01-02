@@ -59,7 +59,8 @@ Unlike traditional binary storage, ``.medf`` treats visual assets as text data:
 - Assets/Images: Converted into Base64 Strings or SVG Code.
 - Advantage: Entire datasets, including visual assets, can be bundled into a single self-contained file, eliminating the need for complex multi-file management.
 
-# 5. Client-Side ImplementationImplementation is achieved using **Vanilla JavaScript** (specifically the ``window.crypto.subtle`` API) without third-party libraries like CryptoJS. This minimizes the attack surface and ensures maximum performance.
+# 5. Client-Side Implementation
+Implementation is achieved using **Vanilla JavaScript** (specifically the ``window.crypto.subtle`` API) without third-party libraries like CryptoJS. This minimizes the attack surface and ensures maximum performance.
 - Key Methods: ``crypto.subtle.deriveKey(): `` Transforms user passwords into cryptographic keys using ``PBKDF2`` or - ``similar.crypto.subtle.encrypt()``: Encrypts the stringified JSON ``payload.crypto.subtle.decrypt()``: Reverts the ciphertext back to readable data after password verification.
 
 # 6. Primary Use Cases
