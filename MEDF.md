@@ -7,7 +7,7 @@
 ---
 
 # Table of Contents
-- [Introduction](https://www.google.com/search?q=%231-introduction)
+- [Introduction](#-1.-introduction)
 - [Security Philosophy](https://www.google.com/search?q=%232-security-philosophy)
 - [Technical Specifications](https://www.google.com/search?q=%233-technical-specifications)
 - 3.1 [Encryption Algorithm](https://www.google.com/search?q=%2331-encryption-algorithm)
@@ -20,7 +20,8 @@
 
 ---
 
-1. IntroductionMirAI Encrypted Data Files (.medf) is a text-based encrypted data storage format designed for secure data exchange within untrusted frontend environments. This format allows developers to store sensitive information locally without relying on backend infrastructure for the encryption process.2. Security PhilosophyThe .medf format is built upon the Zero-Knowledge Architecture principle. This means:Data Sovereignty: The encryption key (password) is entirely managed by the user or creator.Browser Autonomy: All processes utilize Vanilla JS (Web Crypto API), ensuring raw data never touches the network.String Consistency: Data is handled as JSON Strings to ensure compatibility across different web environments before being locked by encryption.3. Technical Specifications3.1 Encryption AlgorithmThe system utilizes AES-GCM (Advanced Encryption Standard - Galois/Counter Mode) with a 256-bit key length. AES-GCM was selected for:Confidentiality: Keeping the content private.Authenticity: Ensuring the data has not been modified by third parties (tamper-proof).3.2 Data Structure (Anatomy)Post-decryption, the .medf file contents follow this structure:{
+# 1. Introduction
+MirAI Encrypted Data Files (.medf) is a text-based encrypted data storage format designed for secure data exchange within untrusted frontend environments. This format allows developers to store sensitive information locally without relying on backend infrastructure for the encryption process.2. Security PhilosophyThe .medf format is built upon the Zero-Knowledge Architecture principle. This means:Data Sovereignty: The encryption key (password) is entirely managed by the user or creator.Browser Autonomy: All processes utilize Vanilla JS (Web Crypto API), ensuring raw data never touches the network.String Consistency: Data is handled as JSON Strings to ensure compatibility across different web environments before being locked by encryption.3. Technical Specifications3.1 Encryption AlgorithmThe system utilizes AES-GCM (Advanced Encryption Standard - Galois/Counter Mode) with a 256-bit key length. AES-GCM was selected for:Confidentiality: Keeping the content private.Authenticity: Ensuring the data has not been modified by third parties (tamper-proof).3.2 Data Structure (Anatomy)Post-decryption, the .medf file contents follow this structure:{
   "header": ["MIRAI_V1", "SECURE_AUTH_CODE"],
   "metadata": {
     "timestamp": "2023-10-27T10:00:00Z",
