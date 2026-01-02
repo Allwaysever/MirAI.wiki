@@ -7,18 +7,16 @@
 ---
 
 # Table of Contents
-- [Introduction](#1-introduction)
-- [Security Philosophy](#2-security-philosophy)
-- [Technical Specifications](#3-technical-specifications)
-- 3.1 [Encryption Algorithm](##3.1-encryption-algorithm)
-- 3.2 [Data Structure (Anatomy)](##3
-2-data-structure-anatomy)
-- 3.3 [Double Header Verification](##3.3-double-header-verification)
-- [Media-as-Code Concept](#4-media-as-code-concept)
-- [Client-Side Implementation](#5-client-side-implementation)
-- [Primary Use Cases](h
-,#6-primary-use-cases)
-- [Glossary & Terminology](#7-glossary--terminology).
+- [1. Introduction](#1-introduction)
+- [2. Security Philosophy](#2-security-philosophy)
+- [3. Technical Specifications](#3-technical-specifications)
+- [3.1. Encryption Algorithm](#31-encryption-algorithm)
+- [3.2. Data Structure (Anatomy)](#32-data-structure-anatomy)
+- [3.3. Double Header Verification](#33-double-header-verification)
+- [4. Media-as-Code Concept](#4-media-as-code-concept)
+- [5.Client-Side Implementation](#5-client-side-implementation)
+- [6. Primary Use Cases](#6-primary-use-cases)
+- [7. Glossary & Terminology](#7-glossary--terminology).
 
 ---
 
@@ -75,4 +73,4 @@ Encrypted Frontend Environment: Securing API Keys (serving as an encrypted ".env
 - Base64: A binary-to-text encoding scheme used to represent images as strings.Ciphertext: The encrypted version of the data, unreadable without the correct key.
 
 © 2025-2026 Allwaysever Project: MirAI
-This project is under Apache 2.0 license
+This project is under [Apache 2.0 license](https://github.com/Allwaysever/MirAI/blob/main/LICENSE)
