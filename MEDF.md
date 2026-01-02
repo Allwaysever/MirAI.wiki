@@ -8,15 +8,17 @@
 
 # Table of Contents
 - [Introduction](#1-introduction)
-- [Security Philosophy](https://www.google.com/search?q=%232-security-philosophy)
-- [Technical Specifications](#2-technical-specifications)
-- 3.1 [Encryption Algorithm](#3.1-encryption-algorithm)
-- 3.2 [Data Structure (Anatomy)](https://www.google.com/search?q=%2332-data-structure-anatomy)
-- 3.3 [Double Header Verification](https://www.google.com/search?q=%2333-double-header-verification)
-- [Media-as-Code Concept](https://www.google.com/search?q=%234-media-as-code-concept)
-- [Client-Side Implementation](https://www.google.com/search?q=%235-client-side-implementation)
-- [Primary Use Cases](https://www.google.com/search?q=%236-primary-use-cases)
-- [Glossary & Terminology](https://www.google.com/search?q=%237-glossary--terminology)
+- [Security Philosophy](#2-security-philosophy)
+- [Technical Specifications](#3-technical-specifications)
+- 3.1 [Encryption Algorithm](##3.1-encryption-algorithm)
+- 3.2 [Data Structure (Anatomy)](##3
+2-data-structure-anatomy)
+- 3.3 [Double Header Verification](##3.3-double-header-verification)
+- [Media-as-Code Concept](#4-media-as-code-concept)
+- [Client-Side Implementation](#5-client-side-implementation)
+- [Primary Use Cases](h
+,#6-primary-use-cases)
+- [Glossary & Terminology](#7-glossary--terminology).
 
 ---
 
