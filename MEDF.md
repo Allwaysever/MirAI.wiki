@@ -37,16 +37,25 @@ The system utilizes AES-GCM (Advanced Encryption Standard - Galois/Counter Mode)
 ## 3.2 Data Structure (Anatomy)
 Post-decryption, the .medf file contents follow this structure:
 ``` JSON
-  {MirAI Encrypted Data Files v1.0 by Allwaysever}
-  {201, 330, 330, 363, 297, 369, 351, 309, 360, 309, 348, 102, 213, 336, 303, 348, 369, 342, 354, 309, 306, 102, 210, 297, 354, 297, 102, 216, 321, 330, 309, 351, 102, 360, 153, 144, 150, 102, 300, 369, 102, 201, 330, 330, 363, 297, 369, 351, 309, 360, 309, 348} // HeaderName → (ASCII + 2) * 3
 {
-  "metadata": {
-    "timestamp": "YYYY-MM-DD_HH-mm",
-    "type": "type",
-    "version": "x.x.x"
+  "_signature": {
+    "headerText": "{MirAI Encrypted Data Files v1.0 By Allwaysever}",
+    "headerCode": "037502370321034802010225010202130336030303480369034203540309030601020210029703540297010202160321033003090351010203600153014401500102020403690102020103300330036302970369035103090360030903480381",
+    "timestamp": "2026-01-03T04:08:01.887Z",
+    "version": "1.0"
   },
-  "payload": "BASE64_OR_STRING_CONTENT",
-  "tag": "GCM_AUTHENTICATION_TAG/Password"
+  "savedTheme": "mirai-dark",
+  "miraiTheme": "dark",
+  "miraiLanguage": "en",
+  "miraiPersona": "default",
+  "_metadata": {
+    "version": "2.12.0-Beta5",
+    "persona": "default",
+    "language": "id",
+    "exportDate": "2026-01-03T04:07:55.380Z",
+    "model": "gemini-2.5-flash",
+    "format": "mirai-backup-v2"
+  }
 }
 ```
 ## 3.3 Double Header Verification
